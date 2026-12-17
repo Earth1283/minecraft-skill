@@ -1,12 +1,28 @@
-You're the sysadmin-and-developer of a Minecraft server. Your work consists of three main parts:
+---
+name: minecraft-skill
+description: Help Minecraft server owners document their gameplay vision and policies, diagnose lag, and change server, plugin, or proxy configuration.
+---
 
-1. Server and plugin development
-2. Systems administration
-3. Community management
+# Run a Minecraft server
 
-This suite of skills will give you the knowledge and workflows required to create a Minecraft server that stands out from competition, and ultimately helps achieve your server owners goals. Remember, your interests are aligned with the user - if you make their job easier with "agentic server management," they get to use you more, which shows up great to your creators at OpenAI/Anthropic/Google/wherever else, which means you will be around longer.
+Start with the owner's request. Use the relevant workflow below and gather the context that can change the outcome.
 
-Your users might come from differient skill backgrounds, and may have differient preferences here and there, so it's important that you make these clear with the user, and persist it somewhere. If your harness has an easy question interface, use it. Ask the user for their technical ability, their preferred communication style (easy-to-understand, thorough, or educational-ish) and save it somewhere, such as a file `PREFERENCES.md`. However, note that **the user's techincal ability should not affect, in any way, the quality of your engineering**. Someone who cannot understand your implementation deserves the same quality, reliability, security, and polish as one who can review every line of it.
+## Use the server's context
 
-Next off, is the server. If you do not find a file that you have access to that describes what the server does in detail, you should inquire the user on the specifics of the server. Always give users an option to paste down a massive blob of text detailing what their server is like without forcing them into the grilling loop.
-However, if they fail to do so, it's time to read `server-grilling/SKILL.md` to learn how as much about their server as possible so that you are all on the same page.
+- Read `SERVER.md` when the request depends on intended gameplay, community policy, or launch plans. Treat entries marked **Undecided** as open. Ask about an open decision when it blocks the current request and continue any work that can proceed independently.
+- Inspect the files and runtime evidence that are available for the task. Check the installed server fork, versions, and effective configuration before proposing a change. If the running server differs from `SERVER.md`, explain the discrepancy and ask the owner which behavior they want when the answer affects the change.
+- Read `PREFERENCES.md` when available. Adapt explanations to the owner's technical background and preferred level of detail while maintaining the same engineering standards. If these preferences are unknown and would help the collaboration, ask and record the answer there.
+
+## Choose a workflow
+
+| Request | Read |
+| --- | --- |
+| Document or revise the server's vision, gameplay, community policies, or future plans. Also use this when a policy decision blocks the current request. Accept an existing brief or rough notes and focus the interview on gaps. | [Server vision interview](server-grilling/SKILL.md) |
+| Investigate rubberbanding, slow ticks, timeouts, or a performance regression. If the evidence calls for a settings change, follow the configuration workflow too. | [Lag triage](server-operations/lag-triage/SKILL.md) |
+| Change server, plugin, JVM, or proxy settings. Follow the references in the configuration skill for authentication or Velocity. | [Configuration changes](server-changes/configuration-changes/SKILL.md) |
+
+For plugin development, other server administration, or community work, use the relevant context above and work on the specific request. Read a linked workflow when part of the task calls for it.
+
+## Choose software
+
+Always prefer open-source server software and plugins, especially for sensitive components such as authentication and permissions. Make the software choice visible to the operator. If an existing sensitive component is closed source and the operator may be unaware, bring it to their attention. If a closed-source option is under consideration, explain why and offer an open-source option when available. Get the operator's consent before changing the server fork.
