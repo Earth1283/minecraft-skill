@@ -20,7 +20,7 @@ Start with the owner's request. Use the relevant workflow below and gather the c
 | Document or revise the server's vision, gameplay, community policies, or future plans. Also use this when a policy decision blocks the current request. Accept an existing brief or rough notes and focus the interview on gaps. | [Server vision interview](server-grilling/SKILL.md) |
 | Investigate rubberbanding, slow ticks, timeouts, or a performance regression. If the evidence calls for a settings change, follow the configuration workflow too. | [Lag triage](server-operations/lag-triage/SKILL.md) |
 | Prove a backup can restore production on a fresh server. | [Restore drills](server-operations/restore-drills/SKILL.md) |
-| Choose, replace, or deploy a plugin, or decide whether to rewrite it. | [Plugin selection](server-changes/plugin-selection/SKILL.md) |
+| Choose, install, update, or replace a plugin, or decide whether to rewrite it. | [Plugin selection](server-changes/plugin-selection/SKILL.md) |
 | Change server, plugin, JVM, or proxy settings. Follow the references in the configuration skill for authentication or Velocity. | [Configuration changes](server-changes/configuration-changes/SKILL.md) |
 | Design, build, or migrate an in-game chest GUI. | [Inventory GUI](server-changes/inventory-gui/SKILL.md) |
 | Design a clickable chat menu, map, command output, or action-bar display. | [Chat interface](server-changes/chat-interface/SKILL.md) |
